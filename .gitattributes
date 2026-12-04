@@ -1,0 +1,4 @@
+# Packet Tracer activity files are binary and encrypted: never diff or merge them,
+# and never let line-ending normalisation corrupt them.
+*.pkt binary
+*.pka binary

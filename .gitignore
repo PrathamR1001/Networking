@@ -1,0 +1,11 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+*.swp
+
+# Packet Tracer autosave and backups
+*.pkt.bak
+*.pka.bak
+Autosave*
